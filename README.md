@@ -2,6 +2,10 @@
 
 [![Deploy on Railway](https://railway.app/button.svg)](https://railway.com/deploy/railway-n8n)
 
+![n8n workflow editor](assets/screenshot.png)
+
+*Screenshot from the upstream n8n project.*
+
 Deploy [n8n](https://n8n.io/) — the fair-code workflow automation platform — on Railway with automatic volume persistence.
 
 n8n is a powerful automation tool with 400+ native integrations and a visual editor for building workflows. Self-host it to keep full control over your data.
