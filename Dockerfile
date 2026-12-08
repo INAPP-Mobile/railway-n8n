@@ -15,6 +15,10 @@ RUN chmod +x /usr/local/bin/railway-entrypoint.sh
 # The original n8n docker-entrypoint.sh handles dropping to the node user
 
 ENV GENERIC_TIMEZONE=UTC
+# Pin the data dir to the volume mount: the wrapper runs as root, so
+# n8n would otherwise write to /root/.n8n and lose all data on redeploy
+ENV N8N_USER_FOLDER=/home/node/.n8n
+ENV HOME=/home/node
 ENV NODE_ENV=production
 ENV N8N_BASIC_AUTH_ACTIVE=false
 
