@@ -86,7 +86,7 @@ To connect n8n to PostgreSQL, set these environment variables:
 
 | Setting | Value |
 |---|---|
-| Base Image | `n8nio/n8n:3.5.8` |
+| Base Image | `n8nio/n8n:3.6.8` |
 | Port | `5678` (HTTP) |
 | Health Check Path | `/` |
 | Restart Policy | On Failure (max 5 retries) |
@@ -118,7 +118,7 @@ Click the Deploy button above to deploy on Railway with automatic HTTPS, scaling
 
 - **Railway (recommended)**: One-click deploy, automatic HTTPS, persistent volume, and scaling
 - **Docker/Podman**: Self-host on your own server with Docker Compose
-- **Kubernetes**: Deploy using the official Docker image (`n8nio/n8n:3.5.8`)
+- **Kubernetes**: Deploy using the official Docker image (`n8nio/n8n:3.6.8`)
 
 ## About Hosting
 
