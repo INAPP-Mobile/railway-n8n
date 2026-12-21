@@ -4,7 +4,7 @@
 #   - Port 5678 exposed
 #   - Node.js + YAML support built in
 # This template only adds configurable environment defaults and a health check.
-FROM n8nio/n8n:3.5.8@sha256:ff6579e7045a8916ea101cc11081ed7a3593d5cab61ad31d07fa48d2e1155f9b
+FROM n8nio/n8n:3.6.7@sha256:20d6592bc0e972d24d5c76c44e17c587d9def4f81a153d6ea5170a8d717c5576
 
 # Entrypoint wrapper: forwards Railway's PORT to n8n's N8N_PORT
 USER root
