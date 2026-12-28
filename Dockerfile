@@ -1,10 +1,10 @@
-# n8n version: 3.6.8 (stable channel) — bump when updating
+# n8n version: 3.7.6 (stable channel) — bump when updating
 # Official n8n Docker image already has:
 #   - docker-entrypoint.sh (via tini) for graceful shutdown/restart
 #   - Port 5678 exposed
 #   - Node.js + YAML support built in
 # This template only adds configurable environment defaults and a health check.
-FROM n8nio/n8n:3.6.8@sha256:e58f2e66fe8f22ddc13445a3eb7bdbb9417e68fb24565fd680b1db87767ede04
+FROM n8nio/n8n:3.7.6@sha256:159f0a34add1ebc16dfc788997f2c2d7efafc505527ce735564245520df7d7b4
 
 # Entrypoint wrapper: forwards Railway's PORT to n8n's N8N_PORT
 USER root
